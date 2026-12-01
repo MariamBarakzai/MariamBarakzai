@@ -1,39 +1,48 @@
-# Hi, I'm Mariam 👋
+<h1 align="center">Mariam Barakzai</h1>
 
-Computer science student at HTL Wien West in Vienna. I enjoy databases, Java and building small projects that show how things really work.
+<p align="center">
+  <b>Informatik · Datenbanken · Java</b><br>
+  HTL Wien West · Wien
+</p>
 
-## What I'm working on
+<p align="center">
+  <img src="https://img.shields.io/badge/Java-8b5cf6?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
+  <img src="https://img.shields.io/badge/SQL-8b5cf6?style=for-the-badge" alt="SQL">
+  <img src="https://img.shields.io/badge/MariaDB-8b5cf6?style=for-the-badge&logo=mariadb&logoColor=white" alt="MariaDB">
+  <img src="https://img.shields.io/badge/MySQL-8b5cf6?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
+  <img src="https://img.shields.io/badge/Maven-8b5cf6?style=for-the-badge&logo=apachemaven&logoColor=white" alt="Maven">
+  <img src="https://img.shields.io/badge/Vue.js-8b5cf6?style=for-the-badge&logo=vuedotjs&logoColor=white" alt="Vue.js">
+  <img src="https://img.shields.io/badge/C%2B%2B-8b5cf6?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++">
+  <img src="https://img.shields.io/badge/Git-8b5cf6?style=for-the-badge&logo=git&logoColor=white" alt="Git">
+</p>
 
-I'm building a portfolio with one project for every topic I learn. Each project comes with a README, setup instructions and the results of the demos.
+---
 
-## Projects
+## Über mich
 
-| Project | What it shows | Tech |
-|---|---|---|
-| [bank-transaction-lab](https://github.com/MariamBarakzai/bank-transaction-lab) | Transactions: commit and rollback, lost update fixed with `SELECT ... FOR UPDATE`, deadlock retry | Java, JDBC, MariaDB |
-| [db-access-control-lab](https://github.com/MariamBarakzai/db-access-control-lab) | Access control: users, roles, least privilege, views, `EXECUTE` on procedures, an automatic permission matrix | Java, JDBC, MariaDB |
-| [webshop-search-lab](https://github.com/MariamBarakzai/webshop-search-lab) | Indexes: full table scan vs. index lookup on 300,000 products, composite indexes, `EXPLAIN` | SQL, MariaDB |
+Ich lerne Informatik an der HTL Wien West und mag am liebsten alles, was mit Datenbanken zu tun hat. Zu jedem Thema, das ich lerne, baue ich ein eigenes Projekt. So kann ich es nicht nur erklären, sondern habe es selbst ausprobiert, und jedes Projekt hat ein README mit Anleitung und Ergebnissen.
 
-## Other things I've built
+## Projekte
 
-- A full CRUD application with Vue.js and json-server for a graded school project, including an oral defense.
-- An Arduino game console with three mini games (Stacker, Catcher, Dodge) and a web page that controls it over USB with the Web Serial API. Team project, I wrote the software.
+| Projekt | Thema | Was man sieht |
+|:--|:--|:--|
+| [bank-transaction-lab](https://github.com/MariamBarakzai/bank-transaction-lab) | Transaktionen | Commit und Rollback, Lost Update mit `FOR UPDATE` gelöst, Deadlock mit automatischem Wiederholen |
+| [db-access-control-lab](https://github.com/MariamBarakzai/db-access-control-lab) | Rechte und Rollen | Least Privilege, Views, `EXECUTE` auf Prozeduren, eine automatische Rechte-Matrix |
+| [webshop-search-lab](https://github.com/MariamBarakzai/webshop-search-lab) | Indizes | 300.000 Produkte, Full Table Scan gegen Index, zusammengesetzte Indizes, `EXPLAIN` |
 
-## Skills
+Technik: Java, JDBC, MariaDB, SQL, Maven
 
-![Java](https://img.shields.io/badge/Java-21-ED8B02?style=flat&logo=openjdk&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat)
-![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat&logo=mariadb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat&logo=apachemaven&logoColor=white)
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat&logo=vuedotjs&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
+## Weitere Arbeiten
 
-**Databases:** transactions and isolation levels, indexes and `EXPLAIN`, roles and privileges (DCL), views, stored procedures, backup with `mysqldump`
-**Tools:** IntelliJ IDEA, VS Code, XAMPP, Arduino IDE
+- **CRUD-Anwendung** mit Vue.js und json-server für ein Schulprojekt, inklusive mündlicher Verteidigung
+- **Arduino-Spielekonsole** mit drei Minispielen (Stacker, Catcher, Dodge) und einer Webseite, die sie per Web Serial API über USB steuert. Teamprojekt, ich war für die Software zuständig
 
-## Contact
+## Schwerpunkte
 
-📧 YOUR-EMAIL-HERE
+**Datenbanken:** Transaktionen und Isolationslevel · Indizes und `EXPLAIN` · Benutzer, Rollen und Rechte · Views und Prozeduren · Backup mit `mysqldump`
+
+**Werkzeuge:** IntelliJ IDEA · VS Code · Git und GitHub · XAMPP · Arduino IDE
+
+## Kontakt
+
+<a href="mailto:DEINE-MAIL@BEISPIEL.AT">DEINE-MAIL@BEISPIEL.AT</a>
