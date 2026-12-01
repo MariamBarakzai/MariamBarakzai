@@ -45,4 +45,3 @@ Technik: Java, JDBC, MariaDB, SQL, Maven
 
 ## Kontakt
 
-<a href="mailto:DEINE-MAIL@BEISPIEL.AT">DEINE-MAIL@BEISPIEL.AT</a>
