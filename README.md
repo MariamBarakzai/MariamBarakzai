@@ -34,6 +34,8 @@ Ich lerne Informatik an der HTL Wien West und mag am liebsten alles, was mit Dat
 | [backup-restore-lab](https://github.com/MariamBarakzai/backup-restore-lab) | Dump und Import | Backup mit `mysqldump`, Aufräumen alter Sicherungen, Restore in eine Testdatenbank, Prüfung mit Zeilenanzahl und Prüfsumme |
 | [linux-admin-toolbox](https://github.com/MariamBarakzai/linux-admin-toolbox) | Linux | Bash-Skripte für Website-Check, Backup, Systembericht und Server-Setup, dazu ein Spickzettel |
 | [cron-lab](https://github.com/MariamBarakzai/cron-lab) | Cron | Geplante Jobs mit Cron, ein Erklärer für Cron-Ausdrücke und ein Monitor, der prüft, ob die Jobs wirklich gelaufen sind |
+
+
 Technik: Java, JDBC, MariaDB, SQL, Maven, Bash
 
 ## Weitere Arbeiten
